@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introducción a la Algoritmia — SENA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Css/Style.css">  
+  
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Algo<span>ritm</span>ia</div>
+  <ul class="nav-links">
+    <li><a href="#intro" class="active">Inicio</a></li>
+    <li><a href="#definicion">Definición</a></li>
+    <li><a href="#pensamiento">Pensamiento</a></li>
+    <li><a href="#solucion">Solución</a></li>
+    <li><a href="#logica">Lógica</a></li>
+    <li><a href="#tablas">Tablas</a></li>
+    <li><a href="#ejercicios">Ejercicios</a></li>
+  </ul>
+  <span class="nav-badge">SENA · ADSO</span>
+</nav>
+
+<main>
+
+<section id="intro" style="max-width:100%;padding:0">
+  <div id="hero">
+    <svg class="hero-bg" viewBox="0 0 1400 700" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#6ee7b7" stop-opacity=".18"/>
+          <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="g2" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#a78bfa" stop-opacity=".18"/>
+          <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="g3" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity=".1"/>
+          <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <circle cx="200" cy="200" r="260" fill="url(#g2)"/>
+      <circle cx="900" cy="350" r="300" fill="url(#g1)"/>
+      <circle cx="1300" cy="600" r="200" fill="url(#g3)"/>
+    </svg>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">Guía de Aprendizaje</div>
+      <h1>
+        Introducción<br>
+        a la <span class="accent">Algorit</span><span class="accent2">mia</span>
+      </h1>
+      <p class="hero-desc">
+        En la vida cotidiana se deben diseñar y planear soluciones a problemas del día a día. La estrategia
+        <strong style="color:var(--text)">"divide y vencerás"</strong> consiste en segmentar un problema grande
+        en pequeños subproblemas más fáciles de abordar, cuya unión logra la solución completa.
+        Computacionalmente, los grandes sistemas informáticos son exactamente eso: conjuntos de instrucciones
+        que resuelven problemas puntuales.
+      </p>
+      <div class="hero-tags">
+        <span class="tag"><span class="tag-dot mint"></span>Algoritmos</span>
+        <span class="tag"><span class="tag-dot violet"></span>Lógica Matemática</span>
+        <span class="tag"><span class="tag-dot amber"></span>Pensamiento Creativo</span>
+        <span class="tag"><span class="tag-dot" style="background:#f472b6"></span>Tablas de Verdad</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="definicion">
+  <div class="sec-label">Tema 1</div>
+  <h2>Definición de <span class="m">Algoritmo</span></h2>
+  <p class="section-intro">
+    La aplicación apropiada de una serie de pasos detallados puede garantizar una solución correcta
+    a un problema. Así, la programación de computadores se basa en esta práctica.
+  </p>
+
+  <div class="def-box">
+    <p>Conjunto ordenado y finito de operaciones que permite hallar la solución de un problema.</p>
+    <cite>— Real Academia Española, 2020</cite>
+  </div>
+
+  <p style="color:var(--muted);font-size:.95rem;margin-bottom:1.5rem">
+    Computacionalmente, las máquinas realizan operaciones matemáticas muy básicas, pero en cantidades
+    enormes y en tiempos muy cortos. La solución de un problema se convierte en una gran cantidad de
+    pequeñas operaciones agrupadas en procesos, que juntos componen la respuesta final.
+  </p>
+
+  <img src="IMG/3-7.jpg" alt="Relación entre algoritmo, diagrama de flujo y código" style="max-width:100%; height:auto; display:block; margin:2rem auto; border-radius:8px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+
+  <h3>Características de un Algoritmo</h3>
+  <div class="char-grid">
+    <div class="char-node" data-symbol="PROCESO">
+      <h4>Realizable</h4>
+      <p>El proceso debe terminar después de una cantidad <em>finita</em> de pasos. Un algoritmo inaplicable resulta infinito o encuentra un obstáculo insuperable sin arrojar resultado.</p>
+    </div>
+    <div class="char-node" data-symbol="PROCESO">
+      <h4>Comprensible</h4>
+      <p>Debe ser claro lo que hace, de forma que quien ejecute los pasos — humano o máquina — sepa <em>qué</em>, <em>cómo</em> y <em>cuándo</em> hacerlo.</p>
+    </div>
+    <div class="char-node" data-symbol="DECISIÓN">
+      <h4>Preciso</h4>
+      <p>El orden de ejecución debe estar perfectamente indicado. Ejecutado varias veces con los mismos datos, el resultado debe ser siempre el mismo: <em>determinismo</em>.</p>
+    </div>
+  </div>
+
+  <h3>Video explicativo</h3>
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube.com/embed/7bu6jnb5q8s"
+            title="Introducción a la Algoritmia"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<section id="pensamiento">
+  <div class="sec-label">Tema 1.2</div>
+  <h2>Pensamiento <span class="v">Algorítmico</span></h2>
+  <p class="section-intro">
+    Un mismo problema puede resolverse de varias maneras. Lo que siempre tendrán en común las soluciones
+    es que usaron una <strong style="color:var(--text)">secuencia de pasos ordenados</strong>.
+    Imagina que se pide a varios aprendices dibujar un cuadrado sin levantar el lápiz: cada uno
+    puede empezar por un lado diferente y llegar al mismo resultado.
+  </p>
+
+  <img src="IMG/Logical-Thinking-activities.jpg" alt="Actividades que estimulan el pensamiento lógico" style="max-width:100%; height:auto; display:block; margin:2rem auto; border-radius:8px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+
+  <svg class="flow-diagram" viewBox="0 0 480 340" xmlns="http://www.w3.org/2000/svg">
+    <line x1="240" y1="40" x2="240" y2="300" stroke="#1f1f3a" stroke-width="2"/>
+    <defs>
+      <marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+        <path d="M0,0 L8,4 L0,8 Z" fill="#6ee7b7" opacity=".5"/>
+      </marker>
+    </defs>
+    <line x1="240" y1="90" x2="240" y2="120" stroke="#6ee7b7" stroke-width="1.5" opacity=".4" marker-end="url(#arr)"/>
+    <line x1="240" y1="170" x2="240" y2="200" stroke="#6ee7b7" stroke-width="1.5" opacity=".4" marker-end="url(#arr)"/>
+    <line x1="240" y1="250" x2="240" y2="280" stroke="#6ee7b7" stroke-width="1.5" opacity=".4" marker-end="url(#arr)"/>
+
+    <rect x="120" y="30" width="240" height="54" rx="8" fill="#14142a" stroke="#6ee7b7" stroke-width="1.5"/>
+    <text x="240" y="52" text-anchor="middle" fill="#6ee7b7" font-family="Space Grotesk" font-weight="700" font-size="13">1. Entender el problema</text>
+    <text x="240" y="70" text-anchor="middle" fill="#8888aa" font-family="Inter" font-size="10">Comprender qué se pide resolver</text>
+
+    <polygon points="240,120 370,155 240,190 110,155" fill="#14142a" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="240" y="151" text-anchor="middle" fill="#a78bfa" font-family="Space Grotesk" font-weight="700" font-size="12">2. Hacer un plan</text>
+    <text x="240" y="167" text-anchor="middle" fill="#8888aa" font-family="Inter" font-size="10">Escoger la ruta a seguir</text>
+
+    <rect x="120" y="200" width="240" height="54" rx="8" fill="#14142a" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="240" y="222" text-anchor="middle" fill="#fbbf24" font-family="Space Grotesk" font-weight="700" font-size="13">3. Ejecutar el plan</text>
+    <text x="240" y="240" text-anchor="middle" fill="#8888aa" font-family="Inter" font-size="10">Plasmar el plan en la solución</text>
+
+    <rect x="120" y="280" width="240" height="50" rx="25" fill="#14142a" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="240" y="302" text-anchor="middle" fill="#f472b6" font-family="Space Grotesk" font-weight="700" font-size="13">4. Revisar</text>
+    <text x="240" y="318" text-anchor="middle" fill="#8888aa" font-family="Inter" font-size="10">Verificar que se alcanzó el objetivo</text>
+  </svg>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot">1</div>
+      <div class="tl-title">Entender el problema</div>
+      <div class="tl-text">Comprender el enunciado del problema propuesto por el instructor o el cliente.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot">2</div>
+      <div class="tl-title">Hacer un plan</div>
+      <div class="tl-text">Escoger la ruta o estrategia a seguir para llegar a la solución.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot">3</div>
+      <div class="tl-title">Ejecutar el plan</div>
+      <div class="tl-text">Plasmar el plan y llevar a cabo la solución propuesta.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot">4</div>
+      <div class="tl-title">Revisar</div>
+      <div class="tl-text">Verificar el resultado y comprobar que se alcanzó el objetivo. Si el problema es complejo, puede ser necesario volver y analizar nuevamente.</div>
+    </div>
+  </div>
+</section>
+
+<section id="solucion">
+  <div class="sec-label">Tema 1.3 — 1.4</div>
+  <h2>Solución de <span class="m">Problemas</span></h2>
+
+  <div class="quote-violet">
+    <p>"En el ámbito de la computación los algoritmos son una herramienta que permite describir claramente un conjunto finito de instrucciones ordenadas secuencialmente y libres de ambigüedad, que debe llevar a cabo un computador para lograr un resultado previsible."</p>
+    <cite>— López, 2019, p. 7</cite>
+  </div>
+
+  <h3>Ejemplos de algoritmos cotidianos</h3>
+  <div class="cards-2">
+    <div class="steps-box">
+      <h4>💻 Apagar una computadora</h4>
+      <div class="step-row"><span class="step-num">1</span><span class="step-text">Guardar todos los archivos abiertos</span></div>
+      <div class="step-row"><span class="step-num">2</span><span class="step-text">Cerrar todas las aplicaciones en ejecución</span></div>
+      <div class="step-row"><span class="step-num">3</span><span class="step-text">Ir al menú Inicio o equivalente</span></div>
+      <div class="step-row"><span class="step-num">4</span><span class="step-text">Seleccionar la opción "Apagar"</span></div>
+      <div class="step-row"><span class="step-num">5</span><span class="step-text">Confirmar la acción y esperar el apagado</span></div>
+    </div>
+    <div class="steps-box">
+      <h4>📱 Cargar un celular</h4>
+      <div class="step-row"><span class="step-num">1</span><span class="step-text">Tomar el cable del cargador</span></div>
+      <div class="step-row"><span class="step-num">2</span><span class="step-text">Conectar el cargador a la toma eléctrica</span></div>
+      <div class="step-row"><span class="step-num">3</span><span class="step-text">Conectar el cable al puerto del celular</span></div>
+      <div class="step-row"><span class="step-num">4</span><span class="step-text">Verificar que el indicador de carga aparezca</span></div>
+      <div class="step-row"><span class="step-num">5</span><span class="step-text">Esperar hasta que la batería llegue al 100%</span></div>
+    </div>
+  </div>
+
+  <img src="IMG/flowchart-3.jpg" alt="Ejemplo de diagrama de flujo condicional numérico" style="max-width:300px; height:auto; display:block; margin:2rem auto; border-radius:8px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+
+  <h3>Análisis del problema (entenderlo)</h3>
+  <p class="section-intro" style="margin-bottom:1rem">
+    Como los programas de computador tienen por objetivo resolver problemas puntuales, lo primero que
+    se debe realizar es lograr la mejor comprensión posible de estos.
+  </p>
+  <div class="cards-3">
+    <div class="card">
+      <div class="card-icon mint">📝</div>
+      <h4>Formular el problema</h4>
+      <p>Precisar de forma clara el enunciado del problema. ¿Es posible definirlo más claramente?</p>
+    </div>
+    <div class="card">
+      <div class="card-icon violet">🎯</div>
+      <h4>Especificar resultados</h4>
+      <p>Definir los resultados esperados con la solución. ¿Qué se quiere obtener exactamente?</p>
+    </div>
+    <div class="card">
+      <div class="card-icon amber">🔍</div>
+      <h4>Identificar datos</h4>
+      <p>Reconocer la información disponible. ¿Qué datos son relevantes y cuáles se pueden omitir?</p>
+    </div>
+  </div>
+
+  <div class="info-pill" style="margin-top:1.75rem">
+    <span class="icon">📌</span>
+    <div>
+      <strong style="color:var(--violet)">Ejemplo — Don Juan y el celular:</strong><br>
+      Don Juan necesita decidir cómo comprar un teléfono que cuesta <strong>$870.000</strong> de contado
+      o <strong>$980.000</strong> a crédito; él tiene <strong>$630.000</strong> en efectivo. Como el
+      efectivo no le alcanza para la compra de contado, sus opciones son: comprarlo completamente a
+      crédito, o pagar $630.000 como cuota inicial y diferir el resto.
+    </div>
+  </div>
+
+  <h3>Creatividad — Espiral de Resnick</h3>
+  <p style="color:var(--muted);font-size:.92rem;margin-bottom:1.25rem">
+    Resolver algoritmos requiere creatividad. Según Resnick (2007), el programador debe:
+    <strong style="color:var(--text)">Imaginar</strong> qué quiere hacer →
+    <strong style="color:var(--text)">Crear</strong> un proyecto →
+    <strong style="color:var(--text)">Jugar</strong> y compartir →
+    <strong style="color:var(--text)">Reflexionar</strong> sobre sus experiencias →
+    volver a Imaginar. Esta espiral genera un proceso indefinido de mejoramiento continuo.
+  </p>
+
+  <img src="IMG/10167d866880bf540b09a4ff06633477.jpg" alt="Infografía del proceso creativo" style="max-width:100%; height:auto; display:block; margin:2rem auto; border-radius:8px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+
+  <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" style="max-width:440px;display:block;margin:0 auto 1rem">
+    <defs>
+      <linearGradient id="spiralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#6ee7b7"/>
+        <stop offset="50%" stop-color="#a78bfa"/>
+        <stop offset="100%" stop-color="#fbbf24"/>
+      </linearGradient>
+    </defs>
+    <path d="M200,110 C200,110 240,80 280,110 C320,140 300,180 260,190 C220,200 170,180 150,145 C130,110 145,65 180,50 C215,35 280,45 310,85"
+          fill="none" stroke="url(#spiralGrad)" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="200" cy="55" r="28" fill="#14142a" stroke="#6ee7b7" stroke-width="1.5"/>
+    <text x="200" y="50" text-anchor="middle" fill="#6ee7b7" font-size="9" font-family="Space Grotesk" font-weight="700">IMAGINAR</text>
+    <text x="200" y="63" text-anchor="middle" fill="#8888aa" font-size="8" font-family="Inter">qué quieres</text>
+
+    <circle cx="330" cy="110" r="28" fill="#14142a" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="330" y="105" text-anchor="middle" fill="#a78bfa" font-size="9" font-family="Space Grotesk" font-weight="700">CREAR</text>
+    <text x="330" y="118" text-anchor="middle" fill="#8888aa" font-size="8" font-family="Inter">el proyecto</text>
+
+    <circle cx="250" cy="185" r="28" fill="#14142a" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="250" y="180" text-anchor="middle" fill="#fbbf24" font-size="9" font-family="Space Grotesk" font-weight="700">JUGAR</text>
+    <text x="250" y="193" text-anchor="middle" fill="#8888aa" font-size="8" font-family="Inter">y compartir</text>
+
+    <circle cx="100" cy="155" r="28" fill="#14142a" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="100" y="150" text-anchor="middle" fill="#f472b6" font-size="9" font-family="Space Grotesk" font-weight="700">REFLEXIONAR</text>
+    <text x="100" y="163" text-anchor="middle" fill="#8888aa" font-size="8" font-family="Inter">experiencias</text>
+
+    <text x="185" y="117" text-anchor="middle" fill="#ffffff" font-size="10" font-family="Space Grotesk" font-weight="600" opacity=".35">∞</text>
+  </svg>
+</section>
+
+<section id="logica">
+  <div class="sec-label">Tema 2</div>
+  <h2>Lógica <span class="v">Matemática</span></h2>
+  <p class="section-intro">
+    La lógica matemática es la disciplina que trata de métodos de razonamiento. En un nivel elemental,
+    proporciona reglas y técnicas para determinar si un argumento es válido. Se emplea en matemáticas,
+    ciencias de la computación, ciencias naturales y en la vida cotidiana.
+  </p>
+
+  <h3>Proposiciones</h3>
+  <p style="color:var(--muted);font-size:.92rem;margin-bottom:1rem">
+    Una <strong style="color:var(--text)">proposición</strong> es una oración que puede ser
+    <em>verdadera</em> o <em>falsa</em>, pero no ambas a la vez. Pueden ser
+    <strong style="color:var(--text)">simples</strong> (una sola proposición) o
+    <strong style="color:var(--text)">compuestas</strong> (unidas por conectores lógicos).
+  </p>
+
+  <ul class="prop-list">
+    <li class="prop-item valid">
+      <span class="prop-letter">p:</span>
+      <span class="prop-text">La tierra es plana.</span>
+      <span class="prop-badge v">Válida</span>
+    </li>
+    <li class="prop-item valid">
+      <span class="prop-letter">q:</span>
+      <span class="prop-text">–17 + 38 = 21</span>
+      <span class="prop-badge v">Válida</span>
+    </li>
+    <li class="prop-item invalid">
+      <span class="prop-letter">r:</span>
+      <span class="prop-text">Hola, ¿cómo estás?</span>
+      <span class="prop-badge i">No válida — saludo</span>
+    </li>
+    <li class="prop-item invalid">
+      <span class="prop-letter">s:</span>
+      <span class="prop-text">Lava el carro por favor.</span>
+      <span class="prop-badge i">No válida — orden</span>
+    </li>
+  </ul>
+  <p style="color:var(--muted);font-size:.88rem;margin-bottom:2rem">
+    <strong style="color:var(--text)">p</strong> y <strong style="color:var(--text)">q</strong> son válidas
+    porque pueden tomar valor verdadero o falso. <strong style="color:var(--text)">r</strong> y
+    <strong style="color:var(--text)">s</strong> no son proposiciones porque no pueden evaluarse como V o F.
+  </p>
+
+  <img src="IMG/image-22.jpg" alt="Tabla resumen de proposiciones y conectores lógicos en formato digital" style="max-width:100%; height:auto; display:block; margin:2rem auto; border-radius:8px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+
+  <h3>Conectores Lógicos</h3>
+  <div class="connector-grid">
+    <div class="conn-card and">
+      <h4>∧ AND — Conjunción</h4>
+      <p>Conecta dos proposiciones que se deben cumplir <em>ambas</em> para obtener un resultado verdadero.</p>
+      <div class="conn-example">p ∧ q → Verdadero solo si p=V y q=V</div>
+      <p style="margin-top:.75rem;font-size:.8rem">Ejemplo: "El carro enciende cuando tiene corriente eléctrica <strong>y</strong> gasolina en el tanque."</p>
+    </div>
+    <div class="conn-card or">
+      <h4>∨ OR — Disyunción</h4>
+      <p>Es verdadera cuando al menos <em>una</em> de las proposiciones es verdadera.</p>
+      <div class="conn-example">p ∨ q → Falso solo si p=F y q=F</div>
+      <p style="margin-top:.75rem;font-size:.8rem">Ejemplo: "Iré al parque si no llueve <strong>o</strong> si consigo un paraguas."</p>
+    </div>
+    <div class="conn-card not">
+      <h4>¬ NOT — Negación</h4>
+      <p>Invierte el valor de verdad de una proposición.</p>
+      <div class="conn-example">¬p → Verdadero si p=F</div>
+      <p style="margin-top:.75rem;font-size:.8rem">Ejemplo: Si p = "Hace calor", entonces ¬p = "<strong>No</strong> hace calor."</p>
+    </div>
+    <div class="conn-card cond">
+      <h4>→ Condicional</h4>
+      <p>Falso únicamente cuando la hipótesis es verdadera y la conclusión es falsa.</p>
+      <div class="conn-example">p → q &nbsp; "Si p, entonces q"</div>
+      <p style="margin-top:.75rem;font-size:.8rem">Ejemplo: "Si <strong>no llueve</strong>, then <strong>se arruina la cosecha</strong>."</p>
+    </div>
+  </div>
+
+  <div class="info-pill">
+    <span class="icon">💡</span>
+    <span>También existe la proposición <strong style="color:var(--violet)">bicondicional</strong>:
+    <code style="font-family:var(--font-code);color:var(--mint)"> p ↔ q </code>
+    que se lee "p si y solo si q". Es verdadera cuando ambas proposiciones tienen el mismo valor de verdad.</span>
+  </div>
+</section>
+
+<section id="tablas">
+  <div class="sec-label">Tema 2.2</div>
+  <h2>Tablas de <span class="m">Verdad</span></h2>
+  <p class="section-intro">
+    Una tabla de verdad determina las condiciones en las que un enunciado es verdadero,
+    representando todos los casos posibles de sus proposiciones componentes.
+    Principio de bivalencia: una proposición puede ser <strong style="color:var(--mint)">Verdadera (V / 1)</strong>
+    o <strong style="color:#f87171">Falsa (F / 0)</strong> únicamente.
+  </p>
+
+  <img src="IMG/Example-truth-tables.jpg" alt="Ejemplos de tablas de verdad clásicas escritas" style="max-width:380px; height:auto; display:block; margin:2rem auto; border-radius:8px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+
+  <div class="tables-grid">
+    <div class="truth-wrapper">
+      <div class="truth-label"><span class="sym">∧</span> Conjunción (Y)</div>
+      <table>
+        <thead><tr><th>p</th><th>q</th><th>p ∧ q</th></tr></thead>
+        <tbody>
+          <tr><td class="tv">V</td><td class="tv">V</td><td class="tv">V</td></tr>
+          <tr><td class="tv">V</td><td class="tf">F</td><td class="tf">F</td></tr>
+          <tr><td class="tf">F</td><td class="tv">V</td><td class="tf">F</td></tr>
+          <tr><td class="tf">F</td><td class="tf">F</td><td class="tf">F</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="truth-wrapper">
+      <div class="truth-label"><span class="sym">∨</span> Disyunción (O)</div>
+      <table>
+        <thead><tr><th>p</th><th>q</th><th>p ∨ q</th></tr></thead>
+        <tbody>
+          <tr><td class="tv">V</td><td class="tv">V</td><td class="tv">V</td></tr>
+          <tr><td class="tv">V</td><td class="tf">F</td><td class="tv">V</td></tr>
+          <tr><td class="tf">F</td><td class="tv">V</td><td class="tv">V</td></tr>
+          <tr><td class="tf">F</td><td class="tf">F</td><td class="tf">F</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="truth-wrapper">
+      <div class="truth-label"><span class="sym">¬</span> Negación (NO)</div>
+      <table>
+        <thead><tr><th>p</th><th>¬p</th></tr></thead>
+        <tbody>
+          <tr><td class="tv">V</td><td class="tf">F</td></tr>
+          <tr><td class="tf">F</td><td class="tv">V</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="truth-wrapper">
+      <div class="truth-label"><span class="sym">→</span> Condicional (Si... entonces)</div>
+      <table>
+        <thead><tr><th>p</th><th>q</th><th>p → q</th></tr></thead>
+        <tbody>
+          <tr><td class="tv">V</td><td class="tv">V</td><td class="tv">V</td></tr>
+          <tr><td class="tv">V</td><td class="tf">F</td><td class="tf">F</td></tr>
+          <tr><td class="tf">F</td><td class="tv">V</td><td class="tv">V</td></tr>
+          <tr><td class="tf">F</td><td class="tf">F</td><td class="tv">V</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="truth-wrapper" style="max-width:280px">
+    <div class="truth-label"><span class="sym">↔</span> Bicondicional (p si y solo si q)</div>
+    <table>
+      <thead><tr><th>p</th><th>q</th><th>p ↔ q</th></tr></thead>
+      <tbody>
+        <tr><td class="tv">V</td><td class="tv">V</td><td class="tv">V</td></tr>
+        <tr><td class="tv">V</td><td class="tf">F</td><td class="tf">F</td></tr>
+        <tr><td class="tf">F</td><td class="tv">V</td><td class="tf">F</td></tr>
+        <tr><td class="tf">F</td><td class="tf">F</td><td class="tv">V</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <img src="IMG/illustartion-of-truth-table-2_orig.jpg" alt="Ilustración comparativa completa de las tablas de verdad fundamentales" style="max-width:100%; height:auto; display:block; margin:2rem auto; border-radius:8px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+</section>
+
+<section id="ejercicios">
+  <div class="sec-label">Tema 2.3</div>
+  <h2>Ejercicios de <span class="m">Lógica</span> <span class="v">Proposicional</span></h2>
+  <p class="section-intro">
+    A continuación se presentan ejercicios que permiten identificar un problema, reconocer los datos
+    de entrada y aplicar la lógica proposicional para resolverlos. Haz clic en cada ejercicio para ver
+    la solución completa.
+  </p>
+
+  <div class="exercise" id="ex1">
+    <div class="ex-header" onclick="toggleEx('ex1')">
+      <span class="ex-num">EJ. 01</span>
+      <span class="ex-title">Se necesita personal femenino que sepa Microsoft Office o GSuite</span>
+      <span class="ex-arrow">▼</span>
+    </div>
+    <div class="ex-body">
+      <div class="ex-step">
+        <div class="ex-step-title">1. Identificar el problema</div>
+        <p>Buscar o contratar personal femenino que sepa utilizar Microsoft Office o Google Suite.</p>
+      </div>
+      <div class="ex-step">
+        <div class="ex-step-title">2. Proposiciones atómicas</div>
+        <ul class="prop-list" style="margin:0">
+          <li class="prop-item valid"><span class="prop-letter">p:</span><span class="prop-text">Es personal femenino</span></li>
+          <li class="prop-item valid"><span class="prop-letter">q:</span><span class="prop-text">Sabe utilizar Microsoft Office</span></li>
+          <li class="prop-item valid"><span class="prop-letter">r:</span><span class="prop-text">Sabe utilizar Google Suite</span></li>
+        </ul>
+      </div>
+      <div class="ex-step">
+        <div class="ex-step-title">3. Relación lógica</div>
+        <div class="ex-formula">p ∧ (q ∨ r)</div>
+        <p>La persona debe ser femenina <strong>Y</strong> saber Office <strong>O</strong> GSuite.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="exercise" id="ex2">
+    <div class="ex-header" onclick="toggleEx('ex2')">
+      <span class="ex-num">EJ. 02</span>
+      <span class="ex-title">Juan, Martha y Natalia — ¿Quién cumple los requisitos?</span>
+      <span class="ex-arrow">▼</span>
+    </div>
+    <div class="ex-body">
+      <p style="font-size:.88rem;color:var(--muted);margin-bottom:1rem">
+        Juan sabe Microsoft Office y GSuite. Martha sabe GSuite. Natalia sabe GSuite y Microsoft Office.
+        Aplicar <strong>p ∧ (q ∨ r)</strong> para elegir quiénes cumplen el requisito del ejercicio 1.
+      </p>
+      <div class="ex-table-wrap">
+        <table>
+          <thead>
+            <tr><th>Persona</th><th>p (femenino)</th><th>q (Office)</th><th>r (GSuite)</th><th>q ∨ r</th><th>p ∧ (q ∨ r)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Juan</td>
+              <td class="tf">F</td><td class="tv">V</td><td class="tv">V</td>
+              <td class="tv">V</td><td class="tf">F</td>
+            </tr>
+            <tr>
+              <td>Martha</td>
+              <td class="tv">V</td><td class="tf">F</td><td class="tv">V</td>
+              <td class="tv">V</td><td class="tv">V</td>
+            </tr>
+            <tr>
+              <td>Natalia</td>
+              <td class="tv">V</td><td class="tv">V</td><td class="tv">V</td>
+              <td class="tv">V</td><td class="tv">V</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="info-pill" style="margin-top:1rem">
+        <span class="icon">✅</span>
+        <span><strong>Conclusión:</strong> Martha y Natalia son aptas para el trabajo y quedan seleccionadas.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="exercise" id="ex3">
+    <div class="ex-header" onclick="toggleEx('ex3')">
+      <span class="ex-num">EJ. 03</span>
+      <span class="ex-title">Sandra dice: "adelgazo o no hago dieta" — ¿Cuál es la respuesta correcta?</span>
+      <span class="ex-arrow">▼</span>
+    </div>
+    <div class="ex-body">
+      <div class="ex-step">
+        <div class="ex-step-title">Proposiciones atómicas</div>
+        <ul class="prop-list" style="margin:0 0 .75rem">
+          <li class="prop-item valid"><span class="prop-letter">p:</span><span class="prop-text">adelgazo</span></li>
+          <li class="prop-item valid"><span class="prop-letter">q:</span><span class="prop-text">hago dieta</span></li>
+        </ul>
+      </div>
+      <div class="ex-step">
+        <div class="ex-step-title">Relación lógica</div>
+        <div class="ex-formula">p ∨ ¬q &nbsp; ("adelgazo O no hago dieta")</div>
+      </div>
+      <div class="ex-step">
+        <div class="ex-step-title">Opciones planteadas</div>
+        <ul class="prop-list" style="margin:0">
+          <li class="prop-item invalid"><span class="prop-letter">1.</span><span class="prop-text">Si adelgazo, hago dieta.</span><span class="prop-badge i">Incorrecto</span></li>
+          <li class="prop-item invalid"><span class="prop-letter">2.</span><span class="prop-text">Si no adelgazo, hago dieta.</span><span class="prop-badge i">Incorrecto</span></li>
+          <li class="prop-item invalid"><span class="prop-letter">3.</span><span class="prop-text">Si hago dieta, no adelgazo.</span><span class="prop-badge i">Incorrecto</span></li>
+          <li class="prop-item valid"  ><span class="prop-letter">4.</span><span class="prop-text">Si hago dieta, adelgazo.</span><span class="prop-badge v">Correcto</span></li>
+          <li class="prop-item invalid"><span class="prop-letter">5.</span><span class="prop-text">Hago dieta o no adelgazo.</span><span class="prop-badge i">Incorrecto</span></li>
+        </ul>
+      </div>
+      <div class="ex-table-wrap">
+        <table style="max-width:360px;margin-top:.75rem">
+          <thead><tr><th>p</th><th>q</th><th>¬q</th><th>p ∨ ¬q</th></tr></thead>
+          <tbody>
+            <tr><td class="tv">V</td><td class="tv">V</td><td class="tf">F</td><td class="tv">V</td></tr>
+            <tr><td class="tv">V</td><td class="tf">F</td><td class="tv">V</td><td class="tv">V</td></tr>
+            <tr><td class="tf">F</td><td class="tv">V</td><td class="tf">F</td><td class="tf">F</td></tr>
+            <tr><td class="tf">F</td><td class="tf">F</td><td class="tv">V</td><td class="tv">V</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <p>Guía de aprendizaje — <strong>Introducción a la Algoritmia</strong> · SENA · Tecnología ADSO</p>
+  <p style="margin-top:.35rem;font-size:.75rem">
+    Referencias: RAE (2020) · López García, J.C. (2009) · Resnick, M. (2007) · EcuRed
+  </p>
+</footer>
+
+<script>
+  /* ── Accordion ──────────────────────────────────────────────── */
+  function toggleEx(id) {
+    const el = document.getElementById(id);
+    el.classList.toggle('open');
+  }
+
+  /* ── Active nav on scroll ───────────────────────────────────── */
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        navLinks.forEach(a => a.classList.remove('active'));
+        const active = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
